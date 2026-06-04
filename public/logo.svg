@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120">
+  <!-- Isotipo (scaled to 80x72 centered in 0 0 90 120) -->
+  <g transform="translate(5, 24) scale(0.4)">
+    <!-- P (red, back) -->
+    <path fill-rule="evenodd" fill="#EE293B"
+      d="M 67 38 L 67 175 L 95 175 L 95 112 Q 167 112 167 75 Q 167 38 95 38 Z
+         M 95 60 Q 141 60 141 75 Q 141 90 95 90 Z"/>
+    <!-- T (navy, front) -->
+    <path fill="#1B3554"
+      d="M 5 5 H 140 V 38 H 82 V 175 H 52 V 38 H 5 Z"/>
+  </g>
+  <!-- "To" in navy -->
+  <text x="96" y="80" font-family="'Arial Black', Arial, sans-serif" font-weight="900"
+    font-size="72" fill="#1B3554" letter-spacing="-2">To</text>
+  <!-- "Paquete" in red -->
+  <text x="214" y="80" font-family="'Arial Black', Arial, sans-serif" font-weight="900"
+    font-size="72" fill="#EE293B" letter-spacing="-2">Paquete</text>
+</svg>
