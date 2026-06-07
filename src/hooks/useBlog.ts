@@ -35,6 +35,7 @@ export function useBlogPosts(categoria?: string) {
     setLoading(true)
 
     async function run() {
+      if (!supabase) { setLoading(false); return }
       try {
         let query = supabase
           .from('blog_posts')
@@ -72,6 +73,7 @@ export function useBlogPost(slug: string) {
     setLoading(true)
 
     async function run() {
+      if (!supabase) { setLoading(false); return }
       try {
         const { data, error: err } = await supabase
           .from('blog_posts')
@@ -106,6 +108,7 @@ export function useRelatedPosts(categoria: string, excludeSlug: string) {
     let cancelled = false
 
     async function run() {
+      if (!supabase) { setLoading(false); return }
       try {
         const { data, error: err } = await supabase
           .from('blog_posts')
@@ -138,6 +141,7 @@ export function useBlogCategorias() {
 
   useEffect(() => {
     async function run() {
+      if (!supabase) { setLoading(false); return }
       try {
         const { data } = await supabase
           .from('blog_categorias')

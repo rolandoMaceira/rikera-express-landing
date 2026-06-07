@@ -13,6 +13,7 @@ export function usePricing() {
 
   useEffect(() => {
     async function fetchData() {
+      if (!supabase) { setLoading(false); return }
       try {
         const [provResult, munResult] = await Promise.all([
           supabase
